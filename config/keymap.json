@@ -1,0 +1,1336 @@
+{
+  "$schema": "https://abyss.keyboard-hub.com/schemas/keymap/v1.json",
+  "keyboard": "eyelash-sofle",
+  "name": "Eyelash Sofle ZMK import",
+  "description": "Imported from ZMK Studio",
+  "layers": [
+    {
+      "name": "Base",
+      "bindings": [
+        {
+          "type": "key",
+          "usage": 53,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 30,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 31,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 32,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 33,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 34,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 82,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 35,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 36,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 37,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 38,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 39,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "raw",
+          "zmk": "&kp 117899491",
+          "label": "Key Press 117899491 NO"
+        },
+        {
+          "type": "key",
+          "usage": 43,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 20,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 26,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 8,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 21,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 23,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 81,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 28,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 24,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 12,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 18,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 19,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 49,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 41,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 4,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 22,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 7,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 9,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 10,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 80,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 11,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 13,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 14,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 15,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 51,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 52,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 224,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 29,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 27,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 6,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 25,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 5,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 79,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 17,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 16,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 54,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 55,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 56,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 40,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 226,
+          "usagePage": "consumer"
+        },
+        {
+          "type": "caps_word"
+        },
+        {
+          "type": "key",
+          "usage": 226,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 227,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "mt",
+          "mod": "LSHIFT",
+          "usage": 44,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "mo",
+          "layer": 1
+        },
+        {
+          "type": "key",
+          "usage": 40,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 42,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "mt",
+          "mod": "LSHIFT",
+          "usage": 44,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 231,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 230,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 224,
+          "usagePage": "keyboard"
+        }
+      ],
+      "modules": [
+        {
+          "name": "encoder_left",
+          "type": "rotary_encoder",
+          "clockwise": {
+            "type": "key",
+            "usage": 233,
+            "usagePage": "consumer"
+          },
+          "counterClockwise": {
+            "type": "key",
+            "usage": 234,
+            "usagePage": "consumer"
+          },
+          "firmwareDialect": {
+            "zmk": {
+              "cormoran_rsr": {
+                "sensorIndex": 0,
+                "clockwiseTapMs": 5,
+                "counterClockwiseTapMs": 5
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Navigation",
+      "bindings": [
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "key",
+          "usage": 47,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 48,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "key",
+          "usage": 45,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 46,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "key",
+          "usage": 80,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 81,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 82,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "key",
+          "usage": 79,
+          "usagePage": "keyboard"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        }
+      ],
+      "modules": [
+        {
+          "name": "encoder_left",
+          "type": "rotary_encoder",
+          "clockwise": {
+            "type": "key",
+            "usage": 233,
+            "usagePage": "consumer"
+          },
+          "counterClockwise": {
+            "type": "key",
+            "usage": 234,
+            "usagePage": "consumer"
+          },
+          "firmwareDialect": {
+            "zmk": {
+              "cormoran_rsr": {
+                "sensorIndex": 0,
+                "clockwiseTapMs": 5,
+                "counterClockwiseTapMs": 5
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "unused",
+      "bindings": [
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "raw",
+          "zmk": "&behavior",
+          "label": "behavior 0 NO NO"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        }
+      ],
+      "modules": [
+        {
+          "name": "encoder_left",
+          "type": "rotary_encoder",
+          "clockwise": {
+            "type": "key",
+            "usage": 233,
+            "usagePage": "consumer"
+          },
+          "counterClockwise": {
+            "type": "key",
+            "usage": 234,
+            "usagePage": "consumer"
+          },
+          "firmwareDialect": {
+            "zmk": {
+              "cormoran_rsr": {
+                "sensorIndex": 0,
+                "clockwiseTapMs": 5,
+                "counterClockwiseTapMs": 5
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "unused",
+      "bindings": [
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        }
+      ],
+      "modules": [
+        {
+          "name": "encoder_left",
+          "type": "rotary_encoder",
+          "clockwise": {
+            "type": "key",
+            "usage": 233,
+            "usagePage": "consumer"
+          },
+          "counterClockwise": {
+            "type": "key",
+            "usage": 234,
+            "usagePage": "consumer"
+          },
+          "firmwareDialect": {
+            "zmk": {
+              "cormoran_rsr": {
+                "sensorIndex": 0,
+                "clockwiseTapMs": 5,
+                "counterClockwiseTapMs": 5
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "unused",
+      "bindings": [
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        },
+        {
+          "type": "trans"
+        }
+      ],
+      "modules": [
+        {
+          "name": "encoder_left",
+          "type": "rotary_encoder",
+          "clockwise": {
+            "type": "key",
+            "usage": 233,
+            "usagePage": "consumer"
+          },
+          "counterClockwise": {
+            "type": "key",
+            "usage": 234,
+            "usagePage": "consumer"
+          },
+          "firmwareDialect": {
+            "zmk": {
+              "cormoran_rsr": {
+                "sensorIndex": 0,
+                "clockwiseTapMs": 5,
+                "counterClockwiseTapMs": 5
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "name": "encoder_left",
+      "type": "rotary_encoder",
+      "firmwareDialect": {
+        "zmk": {
+          "cormoran_rsr": {
+            "sensorIndex": 0
+          }
+        }
+      }
+    }
+  ]
+}
